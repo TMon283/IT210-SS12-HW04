@@ -1,0 +1,4 @@
+- Spring Boot quản lý các cấu hình mặc định thông qua cơ chế Auto‑configuration. Khi chạy ứng dụng,
+Spring Boot sẽ nạp một tập hợp các giá trị mặc định như port = 8080... Các giá trị này có thể được
+ghi đè bằng cách khai báo trong file cấu hình
+- Danh sách đầy đủ các cấu hình mặc định có thể tìm thấy trong Spring Boot Reference Documentation
